@@ -1,0 +1,9 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue19954-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/issue19954/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue19954/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-blendmode-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/blendmode/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/blendmode/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue13915-page51 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/issue13915/51.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue13915/51.png

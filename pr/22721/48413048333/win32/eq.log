@@ -1,0 +1,3 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue15352-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1043x1): test_snapshots/win32/firefox/issue15352/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1043x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/eb94a9358640120cc28930cfde06c928ab11059d/win32/firefox/issue15352/1.png

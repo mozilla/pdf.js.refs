@@ -1,0 +1,9 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue12909-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(566x869x1): test_snapshots/win32/firefox/issue12909/1.png
+REFTEST   IMAGE 2 (REFERENCE)(566x869x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/c090740ffade52730c9ab9699da7608a245d9a3e/win32/firefox/issue12909/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-text_layer_arabic_forms-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(800x1013x1): test_snapshots/win32/firefox/text_layer_arabic_forms/1.png
+REFTEST   IMAGE 2 (REFERENCE)(800x1013x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/c090740ffade52730c9ab9699da7608a245d9a3e/win32/firefox/text_layer_arabic_forms/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue11656-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue11656/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/c090740ffade52730c9ab9699da7608a245d9a3e/win32/firefox/issue11656/1.png
