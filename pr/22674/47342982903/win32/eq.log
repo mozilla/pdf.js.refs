@@ -1,0 +1,60 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue8111-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/issue8111/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue8111/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue13372-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/issue13372/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue13372/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-gradientfill-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/gradientfill/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/gradientfill/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-pattern_text_embedded_font-partial-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/pattern_text_embedded_font-partial/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/pattern_text_embedded_font-partial/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16127-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue16127/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue16127/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16127-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue16127/2.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue16127/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-ShowText-ShadingPattern-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/ShowText-ShadingPattern/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/ShowText-ShadingPattern/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue10572-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue10572/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue10572/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-bug1721218_reduced-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/bug1721218_reduced/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/bug1721218_reduced/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16127-partial-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue16127-partial/2.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue16127-partial/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue6961-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/issue6961/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue6961/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue14928-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/issue14928/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue14928/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-bug1844572-save-print-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/bug1844572-save-print/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/bug1844572-save-print/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue17069-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue17069/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue17069/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue19022-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(200x250x1): test_snapshots/win32/firefox/issue19022/1.png
+REFTEST   IMAGE 2 (REFERENCE)(200x250x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue19022/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue20513-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(2044x1536x1): test_snapshots/win32/firefox/issue20513/1.png
+REFTEST   IMAGE 2 (REFERENCE)(2044x1536x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue20513/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16091-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(118x44x1): test_snapshots/win32/firefox/issue16091/1.png
+REFTEST   IMAGE 2 (REFERENCE)(118x44x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue16091/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-pattern_text_embedded_font-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/pattern_text_embedded_font/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/pattern_text_embedded_font/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue14105-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/issue14105/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue14105/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue7821-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(221x72x1): test_snapshots/win32/firefox/issue7821/1.png
+REFTEST   IMAGE 2 (REFERENCE)(221x72x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/6a9c0105e064d43073674dc0e4a5058029164738/win32/firefox/issue7821/1.png

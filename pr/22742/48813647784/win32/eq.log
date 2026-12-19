@@ -1,0 +1,3 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-arabic-rtl-logical-order-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(420x80x1): test_snapshots/win32/firefox/arabic-rtl-logical-order-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(420x80x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/1f312a8930fd1e0333cfe3dc1a09dfcd1d52932d/win32/firefox/arabic-rtl-logical-order-text/1.png

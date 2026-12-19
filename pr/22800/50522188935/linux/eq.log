@@ -1,0 +1,3 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-text_layer_arabic_forms-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(800x1013x1): test_snapshots/linux/firefox/text_layer_arabic_forms/1.png
+REFTEST   IMAGE 2 (REFERENCE)(800x1013x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/1aa2b034dc53682a7efa3f5265a4f6809816c60d/linux/firefox/text_layer_arabic_forms/1.png
