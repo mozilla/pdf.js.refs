@@ -1,0 +1,9 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-blendmode-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/blendmode/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/04634852bdb991578b72d0808107d8d3e57799cb/linux/firefox/blendmode/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue12909-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(566x869x1): test_snapshots/linux/firefox/issue12909/1.png
+REFTEST   IMAGE 2 (REFERENCE)(566x869x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/04634852bdb991578b72d0808107d8d3e57799cb/linux/firefox/issue12909/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-taro-text-page4 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/taro-text/4.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/04634852bdb991578b72d0808107d8d3e57799cb/linux/firefox/taro-text/4.png

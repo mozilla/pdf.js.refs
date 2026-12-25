@@ -1,0 +1,12 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue1127-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/issue1127-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/bff933520d4d743c8a0c405c4631be3579c7984a/linux/firefox/issue1127-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/2.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/bff933520d4d743c8a0c405c4631be3579c7984a/linux/firefox/tracemonkey-text/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page7 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/7.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/bff933520d4d743c8a0c405c4631be3579c7984a/linux/firefox/tracemonkey-text/7.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue1936-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/issue1936-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/bff933520d4d743c8a0c405c4631be3579c7984a/linux/firefox/issue1936-text/1.png

@@ -1,0 +1,9 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-basmala-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/basmala-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/e63d151a06af4bf01c590f020bdda394db895634/win32/firefox/basmala-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-text_layer_arabic_forms-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(800x1013x1): test_snapshots/win32/firefox/text_layer_arabic_forms/1.png
+REFTEST   IMAGE 2 (REFERENCE)(800x1013x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/e63d151a06af4bf01c590f020bdda394db895634/win32/firefox/text_layer_arabic_forms/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-arabiccidtruetype-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/arabiccidtruetype-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/e63d151a06af4bf01c590f020bdda394db895634/win32/firefox/arabiccidtruetype-text/1.png

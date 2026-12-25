@@ -1,0 +1,45 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue1127-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/issue1127-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue1127-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16843-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/issue16843-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue16843-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-highlight/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-highlight/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page3 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-highlight/3.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-highlight/3.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page4 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-highlight/4.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-highlight/4.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page8 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-highlight/8.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-highlight/8.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page10 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-highlight/10.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-highlight/10.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/2.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page3 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/3.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/3.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page4 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/4.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/4.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page8 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/8.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/8.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page10 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/tracemonkey-text/10.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/tracemonkey-text/10.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue15352-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1043x1): test_snapshots/linux/firefox/issue15352/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1043x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue15352/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue1936-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/linux/firefox/issue1936-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/fc87db661861e63b09f7e1d6eae4333fce8848b1/linux/firefox/issue1936-text/1.png

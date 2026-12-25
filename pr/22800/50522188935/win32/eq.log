@@ -1,0 +1,6 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-blendmode-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/blendmode/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/1aa2b034dc53682a7efa3f5265a4f6809816c60d/win32/firefox/blendmode/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-text_layer_arabic_forms-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(800x1013x1): test_snapshots/win32/firefox/text_layer_arabic_forms/1.png
+REFTEST   IMAGE 2 (REFERENCE)(800x1013x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/1aa2b034dc53682a7efa3f5265a4f6809816c60d/win32/firefox/text_layer_arabic_forms/1.png
