@@ -1,0 +1,29 @@
+{
+  "pr": 22865,
+  "sha": "b4e68f2dcb4db3f58850f4a33a63c9d9fc44c455",
+  "refsSha": "f7d9ecb5fa4baea407221149173473d0a8b43e5d",
+  "date": "2026-12-27T16:29:17.585Z",
+  "runUrl": "https://github.com/mozilla/pdf.js.pdfs/actions/runs/52136770014",
+  "platforms": {
+    "linux": {
+      "numRuns": 1450,
+      "numErrors": 0,
+      "numEqFailures": 0,
+      "numFBFFailures": 0,
+      "numEqNoSnapshot": 0,
+      "runtime": 824.326,
+      "broken": []
+    },
+    "win32": {
+      "numRuns": 1087,
+      "numErrors": 0,
+      "numEqFailures": 0,
+      "numFBFFailures": 0,
+      "numEqNoSnapshot": 0,
+      "runtime": 750.1949999999999,
+      "broken": [
+        "shard 4: the test runner did not finish (exit code null)"
+      ]
+    }
+  }
+}

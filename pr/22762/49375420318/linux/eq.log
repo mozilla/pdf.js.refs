@@ -1,0 +1,3 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-bug810214-text-layer-fonts-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/linux/firefox/bug810214-text-layer-fonts/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/23c0e1e1338e8281b3cb72fc6aee3a1d660245ff/linux/firefox/bug810214-text-layer-fonts/1.png

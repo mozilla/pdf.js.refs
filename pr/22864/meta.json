@@ -1,0 +1,27 @@
+{
+  "pr": 22864,
+  "sha": "dde945bde65c83a9f0d606ee7b6b8f71651f7bdb",
+  "refsSha": "6d9dea5f4126c7772d8a0f479ed46c4e9e34f480",
+  "date": "2026-12-27T13:46:46.869Z",
+  "runUrl": "https://github.com/mozilla/pdf.js.pdfs/actions/runs/52116847612",
+  "platforms": {
+    "linux": {
+      "numRuns": 1450,
+      "numErrors": 0,
+      "numEqFailures": 0,
+      "numFBFFailures": 0,
+      "numEqNoSnapshot": 0,
+      "runtime": 786.5509999999999,
+      "broken": []
+    },
+    "win32": {
+      "numRuns": 1450,
+      "numErrors": 0,
+      "numEqFailures": 1,
+      "numFBFFailures": 0,
+      "numEqNoSnapshot": 0,
+      "runtime": 939.5110000000001,
+      "broken": []
+    }
+  }
+}

@@ -1,0 +1,27 @@
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-highlight-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/tracemonkey-highlight/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/tracemonkey-highlight/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-taro-text-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/taro-text/2.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/taro-text/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-bug1130815-text-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1122x1): test_snapshots/win32/firefox/bug1130815-text/2.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1122x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/bug1130815-text/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue19954-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue19954/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/issue19954/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-tracemonkey-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/tracemonkey-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/tracemonkey-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue16843-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue16843-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/issue16843-text/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue15352-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(793x1043x1): test_snapshots/win32/firefox/issue15352/1.png
+REFTEST   IMAGE 2 (REFERENCE)(793x1043x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/issue15352/1.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue19624-text-page2 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(3333x3333x1): test_snapshots/win32/firefox/issue19624-text/2.png
+REFTEST   IMAGE 2 (REFERENCE)(3333x3333x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/issue19624-text/2.png
+REFTEST TEST-UNEXPECTED-FAIL | firefox-issue1936-text-page1 | image comparison (==)
+REFTEST   IMAGE 1 (TEST)(816x1056x1): test_snapshots/win32/firefox/issue1936-text/1.png
+REFTEST   IMAGE 2 (REFERENCE)(816x1056x1): https://raw.githubusercontent.com/mozilla/pdf.js.refs/0d468e3da918fc491e5f0f74277a3815f73134a7/win32/firefox/issue1936-text/1.png
